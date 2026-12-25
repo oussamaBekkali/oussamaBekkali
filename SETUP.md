@@ -1,6 +1,6 @@
 # Oussama Bekkali — Profile Setup
 
-This is a customized terminal-style profile for [@oussamaBekkali](https://github.com/oussamaBekkali). The profile card uses public repository data for its technology list and the GitHub avatar in `source-photo.jpg`; it avoids adding a name or bio that is not published on the account. LinkedIn: [Oussama Bekkali](https://www.linkedin.com/in/oussama-bekkali-427254416).
+This is a customized terminal-style profile for [@oussamaBekkali](https://github.com/oussamaBekkali). The info card values are maintained in `scripts/make_info_card.py`; the portrait uses `source-photo.jpg`. LinkedIn: [Oussama Bekkali](https://www.linkedin.com/in/oussama-bekkali-427254416).
 
 ## Publish the profile
 
@@ -30,7 +30,8 @@ The GitHub Action in `.github/workflows/update-profile-art.yml` refreshes contri
 
 ## Personalize further
 
-- Edit the `ROWS` values in `scripts/make_info_card.py` to add your current focus, technologies, or other details.
+- Update the project and tool details in `README.md` and the `ROWS` values in `scripts/make_info_card.py` together.
+- Change the account name and bio in GitHub profile settings when the intro changes.
 - Replace `source-photo.jpg` with another portrait if preferred, then regenerate the portrait artwork.
 - Update the contact links in `README.md` if you want to use different profiles.
 

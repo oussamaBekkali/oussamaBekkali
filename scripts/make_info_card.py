@@ -23,10 +23,10 @@ CARD_COL_W = 490
 USER = "oussama"
 HOST = "oussamaBekkali"
 ROWS = [
-    ("Focus",      "Web development projects"),
-    ("Stack",      "HTML · PHP · JavaScript · Python"),
-    ("Projects",   "13 public repositories"),
-    ("Reach",      "@oussamaBekkali"),
+    ("Focus",      "Web applications"),
+    ("Web",        "PHP · JavaScript · HTML · CSS"),
+    ("Framework",  "Laravel"),
+    ("AI tools",   "OpenCode · Antigravity · GitHub Copilot · Freebuff · ZCode"),
 ]
 # ------------------------------------------------------------------------------
 
