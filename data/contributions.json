@@ -1,11 +1,11 @@
 {
   "username": "oussamaBekkali",
-  "generated_at": "2026-12-30T14:19:37+00:00",
+  "generated_at": "2026-12-30T18:14:17+00:00",
   "range": {
     "from": "2025-12-28",
     "to": "2026-12-30"
   },
-  "total": 189,
+  "total": 201,
   "days": [
     {
       "date": "2025-12-28",
@@ -1844,19 +1844,19 @@
     },
     {
       "date": "2026-12-30",
-      "count": 0,
-      "level": 0
+      "count": 12,
+      "level": 4
     }
   ],
   "stats": {
-    "current_streak": 6,
-    "longest_streak": 6,
+    "current_streak": 7,
+    "longest_streak": 7,
     "best_day": {
       "date": "2026-10-13",
       "count": 13
     },
-    "active_days": 41,
-    "daily_average": 0.51,
+    "active_days": 42,
+    "daily_average": 0.55,
     "monthly": {
       "2025-12": 0,
       "2026-01": 0,
@@ -1870,7 +1870,7 @@
       "2026-09": 50,
       "2026-10": 63,
       "2026-11": 40,
-      "2026-12": 36
+      "2026-12": 48
     }
   }
 }
