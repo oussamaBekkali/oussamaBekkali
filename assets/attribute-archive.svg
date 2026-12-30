@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="716" viewBox="0 0 1200 716" role="img" aria-labelledby="title desc">
+<title id="title">Attribute Archive</title><desc id="desc">Frontend, backend, database and tool skills equipped; TypeScript, advanced Laravel and mobile development acquiring.</desc>
+<defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#020814"/><stop offset="0.55" stop-color="#04122b"/><stop offset="1" stop-color="#061e47"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#46e0ff" stroke-opacity="0.07"/>
+    </pattern>
+    <style>
+      .mono{font-family:"Noto Sans Mono","Liberation Mono",Consolas,monospace}
+      .display{font-family:Oxanium,"Chakra Petch","Segoe UI",Arial,sans-serif}
+    </style>
+  </defs>
+  <polygon points="24,2 1176,2 1198,24 1198,692 1176,714 24,714 2,692 2,24" fill="url(#bg)" stroke="#46e0ff" stroke-opacity="0.62" stroke-width="2"/>
+  <polygon points="24,2 1176,2 1198,24 1198,692 1176,714 24,714 2,692 2,24" fill="url(#grid)"/>
+  <polygon points="36,13 1164,13 1187,36 1187,680 1164,703 36,703 13,680 13,36" fill="none" stroke="#46e0ff" stroke-opacity="0.2"/>
+  <path d="M2 62V24L24 2H62" fill="none" stroke="#b2f6ff" stroke-width="4"/>
+  <path d="M1138 714h38l22-22v-38" fill="none" stroke="#b2f6ff" stroke-width="4"/>
+  <text x="52" y="56" class="display" font-size="30" font-weight="800" letter-spacing="3" fill="#f2fbff">[ ATTRIBUTE ARCHIVE ]</text>
+  <text x="1148" y="56" text-anchor="end" class="mono" font-size="15" letter-spacing="2" fill="#9ac6ea">SKILL REGISTRY // NON-NUMERIC DISPLAY</text>
+  <line x1="52" y1="76" x2="1148" y2="76" stroke="#46e0ff" stroke-opacity="0.35"/>
+<text x="52" y="132" class="mono" font-size="17" letter-spacing="2" fill="#46e0ff">[FRONTEND]</text>
+<text x="52" y="158" class="mono" font-size="14" letter-spacing="2" fill="#9ac6ea">ATB-FE</text>
+<g>
+      <polygon points="308,104 498,104 506,112 506,138 498,146 308,146 300,138 300,112" fill="#0d55c4" fill-opacity="0.3" stroke="#46e0ff" stroke-opacity="0.75"/>
+      <circle cx="318" cy="125" r="4" fill="#46e0ff"/>
+      <text x="330" y="131" class="mono" font-size="16" fill="#f2fbff">HTML5 <tspan fill="#b2f6ff">[EQUIPPED]</tspan></text>
+    </g>
+<g>
+      <polygon points="528,104 708,104 716,112 716,138 708,146 528,146 520,138 520,112" fill="#0d55c4" fill-opacity="0.3" stroke="#46e0ff" stroke-opacity="0.75"/>
+      <circle cx="538" cy="125" r="4" fill="#46e0ff"/>
+      <text x="550" y="131" class="mono" font-size="16" fill="#f2fbff">CSS3 <tspan fill="#b2f6ff">[EQUIPPED]</tspan></text>
+    </g>
+<g>
+      <polygon points="738,104 980,104 988,112 988,138 980,146 738,146 730,138 730,112" fill="#0d55c4" fill-opacity="0.3" stroke="#46e0ff" stroke-opacity="0.75"/>
+      <circle cx="748" cy="125" r="4" fill="#46e0ff"/>
+      <text x="760" y="131" class="mono" font-size="16" fill="#f2fbff">JavaScript <tspan fill="#b2f6ff">[EQUIPPED]</tspan></text>
+    </g>
+<g>
+      <polygon points="308,158 571,158 579,166 579,192 571,200 308,200 300,192 300,166" fill="#0d55c4" fill-opacity="0.3" stroke="#46e0ff" stroke-opacity="0.75"/>
+      <circle cx="318" cy="179" r="4" fill="#46e0ff"/>
+      <text x="330" y="185" class="mono" font-size="16" fill="#f2fbff">Tailwind CSS <tspan fill="#b2f6ff">[EQUIPPED]</tspan></text>
+    </g>
+<line x1="52" y1="220" x2="1148" y2="220" stroke="#46e0ff" stroke-opacity="0.16"/>
+<text x="52" y="262" class="mono" font-size="17" letter-spacing="2" fill="#46e0ff">[BACKEND]</text>
+<text x="52" y="288" class="mono" font-size="14" letter-spacing="2" fill="#9ac6ea">ATB-BE</text>
+<g>
+      <polygon points="308,234 478,234 486,242 486,268 478,276 308,276 300,268 300,242" fill="#0d55c4" fill-opacity="0.3" stroke="#46e0ff" stroke-opacity="0.75"/>
+      <circle cx="318" cy="255" r="4" fill="#46e0ff"/>
+      <text x="330" y="261" class="mono" font-size="16" fill="#f2fbff">PHP <tspan fill="#b2f6ff">[EQUIPPED]</tspan></text>
+    </g>
+<g>
+      <polygon points="508,234 719,234 727,242 727,268 719,276 508,276 500,268 500,242" fill="#0d55c4" fill-opacity="0.3" stroke="#46e0ff" stroke-opacity="0.75"/>
+      <circle cx="518" cy="255" r="4" fill="#46e0ff"/>
+      <text x="530" y="261" class="mono" font-size="16" fill="#f2fbff">Laravel <tspan fill="#b2f6ff">[EQUIPPED]</tspan></text>
+    </g>
+<g>
+      <polygon points="749,234 981,234 989,242 989,268 981,276 749,276 741,268 741,242" fill="#0d55c4" fill-opacity="0.3" stroke="#46e0ff" stroke-opacity="0.75"/>
+      <circle cx="759" cy="255" r="4" fill="#46e0ff"/>
+      <text x="771" y="261" class="mono" font-size="16" fill="#f2fbff">WordPress <tspan fill="#b2f6ff">[EQUIPPED]</tspan></text>
+    </g>
+<line x1="52" y1="296" x2="1148" y2="296" stroke="#46e0ff" stroke-opacity="0.16"/>
+<text x="52" y="338" class="mono" font-size="17" letter-spacing="2" fill="#46e0ff">[DATABASE]</text>
+<text x="52" y="364" class="mono" font-size="14" letter-spacing="2" fill="#9ac6ea">ATB-DB</text>
+<g>
+      <polygon points="308,310 498,310 506,318 506,344 498,352 308,352 300,344 300,318" fill="#0d55c4" fill-opacity="0.3" stroke="#46e0ff" stroke-opacity="0.75"/>
+      <circle cx="318" cy="331" r="4" fill="#46e0ff"/>
+      <text x="330" y="337" class="mono" font-size="16" fill="#f2fbff">MySQL <tspan fill="#b2f6ff">[EQUIPPED]</tspan></text>
+    </g>
+<line x1="52" y1="372" x2="1148" y2="372" stroke="#46e0ff" stroke-opacity="0.16"/>
+<text x="52" y="414" class="mono" font-size="17" letter-spacing="2" fill="#46e0ff">[DEV TOOLS]</text>
+<text x="52" y="440" class="mono" font-size="14" letter-spacing="2" fill="#9ac6ea">ATB-TL</text>
+<g>
+      <polygon points="308,386 665,386 673,394 673,420 665,428 308,428 300,420 300,394" fill="#0d55c4" fill-opacity="0.3" stroke="#46e0ff" stroke-opacity="0.75"/>
+      <circle cx="318" cy="407" r="4" fill="#46e0ff"/>
+      <text x="330" y="413" class="mono" font-size="16" fill="#f2fbff">AI Prompt Engineering <tspan fill="#b2f6ff">[EQUIPPED]</tspan></text>
+    </g>
+<g>
+      <polygon points="695,386 927,386 935,394 935,420 927,428 695,428 687,420 687,394" fill="#0d55c4" fill-opacity="0.3" stroke="#46e0ff" stroke-opacity="0.75"/>
+      <circle cx="705" cy="407" r="4" fill="#46e0ff"/>
+      <text x="717" y="413" class="mono" font-size="16" fill="#f2fbff">AI Agents <tspan fill="#b2f6ff">[EQUIPPED]</tspan></text>
+    </g>
+<g>
+      <polygon points="957,386 1127,386 1135,394 1135,420 1127,428 957,428 949,420 949,394" fill="#0d55c4" fill-opacity="0.3" stroke="#46e0ff" stroke-opacity="0.75"/>
+      <circle cx="967" cy="407" r="4" fill="#46e0ff"/>
+      <text x="979" y="413" class="mono" font-size="16" fill="#f2fbff">Git <tspan fill="#b2f6ff">[EQUIPPED]</tspan></text>
+    </g>
+<g>
+      <polygon points="308,440 509,440 517,448 517,474 509,482 308,482 300,474 300,448" fill="#0d55c4" fill-opacity="0.3" stroke="#46e0ff" stroke-opacity="0.75"/>
+      <circle cx="318" cy="461" r="4" fill="#46e0ff"/>
+      <text x="330" y="467" class="mono" font-size="16" fill="#f2fbff">GitHub <tspan fill="#b2f6ff">[EQUIPPED]</tspan></text>
+    </g>
+<g>
+      <polygon points="539,440 750,440 758,448 758,474 750,482 539,482 531,474 531,448" fill="#0d55c4" fill-opacity="0.3" stroke="#46e0ff" stroke-opacity="0.75"/>
+      <circle cx="549" cy="461" r="4" fill="#46e0ff"/>
+      <text x="561" y="467" class="mono" font-size="16" fill="#f2fbff">VS Code <tspan fill="#b2f6ff">[EQUIPPED]</tspan></text>
+    </g>
+<line x1="52" y1="502" x2="1148" y2="502" stroke="#46e0ff" stroke-opacity="0.16"/>
+<text x="52" y="544" class="mono" font-size="17" letter-spacing="2" fill="#46e0ff">[IN PROGRESS]</text>
+<text x="52" y="570" class="mono" font-size="14" letter-spacing="2" fill="#9ac6ea">ATB-IP</text>
+<g>
+      <polygon points="308,516 561,516 569,524 569,550 561,558 308,558 300,550 300,524" fill="#0d55c4" fill-opacity="0.14" stroke="#46e0ff" stroke-opacity="0.75" stroke-dasharray="5 4"/>
+      <circle cx="318" cy="537" r="4" fill="#2ba8ff"/>
+      <text x="330" y="543" class="mono" font-size="16" fill="#f2fbff">TypeScript <tspan fill="#b2f6ff">[ACQUIRING]</tspan></text>
+    </g>
+<g>
+      <polygon points="591,516 906,516 914,524 914,550 906,558 591,558 583,550 583,524" fill="#0d55c4" fill-opacity="0.14" stroke="#46e0ff" stroke-opacity="0.75" stroke-dasharray="5 4"/>
+      <circle cx="601" cy="537" r="4" fill="#2ba8ff"/>
+      <text x="613" y="543" class="mono" font-size="16" fill="#f2fbff">Advanced Laravel <tspan fill="#b2f6ff">[ACQUIRING]</tspan></text>
+    </g>
+<g>
+      <polygon points="308,570 686,570 694,578 694,604 686,612 308,612 300,604 300,578" fill="#0d55c4" fill-opacity="0.14" stroke="#46e0ff" stroke-opacity="0.75" stroke-dasharray="5 4"/>
+      <circle cx="318" cy="591" r="4" fill="#2ba8ff"/>
+      <text x="330" y="597" class="mono" font-size="16" fill="#f2fbff">Mobile App Development <tspan fill="#b2f6ff">[ACQUIRING]</tspan></text>
+    </g>
+<text x="52" y="682" class="mono" font-size="14" letter-spacing="1" fill="#9ac6ea">AI TOOLS: OPENCODE · ANTIGRAVITY · GITHUB COPILOT · FREEBUFF · ZCODE</text>
+<text x="1148" y="682" text-anchor="end" class="mono" font-size="13" fill="#9ac6ea">NO PROFICIENCY LEVELS CLAIMED</text>
+</svg>
